@@ -1,0 +1,20 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "datetimepicker",
+    "Cyclophosphamide",
+    "Doxorubicin",
+    "FHIR",
+    "fhir",
+    "Codeable",
+    "Antidiabetics",
+    "Diabe",
+    "Meds"
+  ],
+  "ignorePaths": [
+    "node_modules/**",
+    "package-lock.json",
+    "yarn.lock"
+  ]
+} 

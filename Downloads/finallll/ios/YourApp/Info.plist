@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Add these permissions -->
+    <key>NSCameraUsageDescription</key>
+    <string>We need access to your camera to scan prescriptions</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>We need access to your photo library to save scanned prescriptions</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>We need access to save scanned prescriptions to your photo library</string>
+    <!-- ... rest of your plist file ... -->
+</dict>
+</plist> 
